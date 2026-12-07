@@ -160,7 +160,7 @@ EdenPlasticity separates:
 What happened?
 
 ```text
-Dan worked on Edenshore.
+The Council worked on Edenshore.
 ```
 
 ## Context
@@ -168,7 +168,7 @@ Dan worked on Edenshore.
 Why did it matter?
 
 ```text
-Dan repeatedly explores intelligence
+The council repeatedly explores intelligence
 through contained digital worlds.
 ```
 
@@ -177,8 +177,7 @@ through contained digital worlds.
 What changed because of it?
 
 ```text
-The system gradually understands
-Dan's design philosophy.
+The system gradually understands the council's design philosophy.
 ```
 
 ---
